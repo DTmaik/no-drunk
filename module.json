@@ -1,0 +1,19 @@
+{
+    "name": "no-drunk",
+    "author": "DTmaik",
+    "description": "Hides annoying screen effects: drunk, blind, darkness, flash.",
+    "version": "2.4",
+    "options": {
+        "cliName": "No Drunk",
+        "guiName": "No Drunk",
+        "settingsVersion": 5,
+        "settingsFile": "config.json",
+        "settingsMigrator": "settings_migrator.js",
+        "reloadable": true
+    },
+    "servers": [
+        "https://raw.githubusercontent.com/DTmaik/no-drunk/main/"
+    ],
+    "supportUrl": "https://github.com/DTmaik/no-drunk/issues",
+    "disableAutoUpdate": false
+}
