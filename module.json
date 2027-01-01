@@ -2,7 +2,7 @@
     "name": "no-drunk",
     "author": "DTmaik",
     "description": "Hides annoying screen effects: drunk, blind, darkness, flash.",
-    "version": "2.4",
+    "version": "2.5",
     "options": {
         "cliName": "No Drunk",
         "guiName": "No Drunk",

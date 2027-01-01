@@ -1,6 +1,6 @@
 # No Drunk
 
-A TERA Toolbox mod for Classic TERA.
+A TERA Toolbox mod for Classic TERA and Patch 100.
 
 Hides annoying screen effects: the wobbly drunk screen, blindness, darkness and white flashes. The buffs themselves still work, and effects that belong to a boss mechanic stay visible.
 

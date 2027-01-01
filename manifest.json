@@ -1,9 +1,8 @@
 {
     "files": {
-        "LICENSE": "589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2",
-        "README.md": "5d00c10d5e1b54e23697bc7305e389eddcb1df86eeac1566e609438a88808158",
-        "index.js": "85966a132d6af12c7ef6e5af39d3bde629dba62f5d808dcd509698dc104329ca",
-        "module.json": "2e4bd70424c6796192ccb54b5aca1796b6abbc3f3c26bdb8dbd69ae9d95211db",
+        "README.md": "5718187db24fed956429c9b0d8f4e8cf32e4ea4e3ca3db14aa47009350818683",
+        "index.js": "89f54ab79d81ad9f7d9bf2d20482b8fa2345bc70f7f2128d015b19eb2076d706",
+        "module.json": "b438555efaee055006aba711c386e17e8e85ed1428426175f74e6aab8fd2fdf8",
         "settings_migrator.js": "c1429f8760af1e4583edc4acc8c40f4fd967e50780d96328d14b244ee3dc00ac"
     }
 }
